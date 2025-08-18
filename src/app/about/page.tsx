@@ -5,9 +5,9 @@ export default function AboutPage() {
   return (
     <section
       id="about"
-      className="h-screen flex items-center justify-center gap-24"
+      className="flex items-start justify-center gap-24 py-20 px-8"
     >
-      <div>
+      <div className="flex-shrink-0 sticky top-20">
         <Image
           src="/images/me.png"
           alt="About Me"
@@ -16,7 +16,7 @@ export default function AboutPage() {
           className="rounded-lg shadow-lg"
         />
       </div>
-      <div className="max-w-3xl w-full pt-40">
+      <div className="max-w-3xl w-full">
         <h2 className="text-2xl font-bold mb-8">About Me</h2>
         <Timeline
           items={[
@@ -27,9 +27,9 @@ export default function AboutPage() {
                   I started with C, where I built a strong foundation in
                   programming. Then I moved to Java, where I was introduced to
                   OOP and other core principles. Now, I focus in full-stack web
-                  development which I’m currently good at - passionate about
+                  development which I'm currently good at - passionate about
                   creating modern applications that connect design,
-                  functionality, and performance. I’m always eager to continue
+                  functionality, and performance. I'm always eager to continue
                   learning and refining my skills.
                 </p>
               ),
@@ -59,7 +59,6 @@ export default function AboutPage() {
                 </div>
               ),
             },
-
             {
               title: "Education",
               content: "BSIT Undergraduate (4th Year), Bicol University",
@@ -68,7 +67,6 @@ export default function AboutPage() {
               title: "Certifications",
               content: "Test",
             },
-
             {
               title: "Interests",
               content: (
