@@ -4,13 +4,13 @@ import ProjectsPage from "./projects/page";
 
 export default function Home() {
   return (
-    <main className="font-sans min-h-screen text-white">
+    <>
       <section
         id="home"
-        className="flex flex-col px-6 sm:px-12 lg:px-20 xl:px-40 justify-center text-left gap-8 py-32 lg:py-40"
+        className="px-6 sm:px-12 lg:px-20 xl:px-40 py-12 sm:py-24 min-h-screen justify-center flex items-center"
       >
-        <div className="max-w-7xl mx-auto w-full">
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight max-w-4xl">
+        <div className="max-w-6xl mx-auto w-full">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
             <span className="block">
               Hi, I'm <span className="text-white">Jay Bombales</span>,
             </span>
@@ -19,8 +19,7 @@ export default function Home() {
             </span>
             <span className="block">Based in the Philippines.</span>
           </h1>
-
-          <div className="flex flex-wrap gap-6 pt-12 lg:pt-20 items-center">
+          <div className="flex flex-wrap gap-6 pt-10 lg:pt-16 items-center">
             <div className="flex gap-6 items-center">
               <a
                 href="https://www.facebook.com/jay.bombales.1"
@@ -35,6 +34,7 @@ export default function Home() {
                   height={24}
                 />
               </a>
+
               <a
                 href="https://github.com/yaji33"
                 target="_blank"
@@ -48,6 +48,7 @@ export default function Home() {
                   height={24}
                 />
               </a>
+
               <a
                 href="https://www.instagram.com/_yajimaybe/"
                 target="_blank"
@@ -61,6 +62,7 @@ export default function Home() {
                   height={24}
                 />
               </a>
+
               <a
                 href="https://www.linkedin.com/in/jay-bombales-157ab030b/"
                 target="_blank"
@@ -75,8 +77,9 @@ export default function Home() {
                 />
               </a>
             </div>
-            <button className="bg-[#0095FF] text-white px-6 py-3 rounded hover:bg-blue-600 transition-colors ml-0 sm:ml-6">
-              Download CV
+
+            <button className="bg-[#0095FF] text-white px-6 py-3 rounded hover:bg-blue-600 transition-colors">
+              Download Resume
             </button>
           </div>
         </div>
@@ -87,12 +90,24 @@ export default function Home() {
 
       <section
         id="contact"
-        className="flex items-center justify-center px-6 sm:px-12 lg:px-20 py-32"
+        className="px-6 sm:px-12 lg:px-20 xl:px-40 py-12 sm:py-24"
       >
-        <div className="max-w-7xl mx-auto w-full text-center">
+        <div className="max-w-6xl mx-auto w-full text-center">
           <h2 className="text-3xl font-semibold">Contact</h2>
+          <p className="text-gray-400 mt-4 max-w-2xl mx-auto">
+            Ready to bring your ideas to life? Let's connect and discuss how we
+            can work together to create something amazing.
+          </p>
+          <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <a
+              href="mailto:jay.bombales@example.com"
+              className="bg-[#0095FF] text-white px-6 py-3 rounded hover:bg-blue-600 transition-colors"
+            >
+              Get In Touch
+            </a>
+          </div>
         </div>
       </section>
-    </main>
+    </>
   );
 }

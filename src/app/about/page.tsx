@@ -5,7 +5,7 @@ export default function AboutPage() {
   return (
     <section
       id="about"
-      className="flex items-start justify-center gap-24 py-20 px-8"
+      className="flex items-start justify-center gap-24 py-28 px-8 "
     >
       <div className="flex-shrink-0 sticky top-20">
         <Image
@@ -21,16 +21,15 @@ export default function AboutPage() {
         <Timeline
           items={[
             {
-              title: "Introduction",
+              title: "Summary",
               content: (
                 <p>
-                  I started with C, where I built a strong foundation in
-                  programming. Then I moved to Java, where I was introduced to
-                  OOP and other core principles. Now, I focus in full-stack web
-                  development which I'm currently good at - passionate about
-                  creating modern applications that connect design,
-                  functionality, and performance. I'm always eager to continue
-                  learning and refining my skills.
+                  I'm a Full-stack developer with a focus on web Development.
+                  I'm eager to build complex backend layers while
+                  delivering seamless interfaces for users. Consistent with
+                  technologies such as React.js, TypeScript, Node.js, MySQL, and
+                  Supabase, with hands-on experience designing APIs,
+                  Microservices Architecture, and managing databases. 
                 </p>
               ),
             },
@@ -61,7 +60,14 @@ export default function AboutPage() {
             },
             {
               title: "Education",
-              content: "BSIT Undergraduate (4th Year), Bicol University",
+              content: (
+                <div>
+                  <p>Bachelor's Degree In Information Technology</p>
+                  <p className="text-sm opacity-70">
+                    Bicol University - 4th Year
+                  </p>
+                </div>
+              ),
             },
             {
               title: "Certifications",
