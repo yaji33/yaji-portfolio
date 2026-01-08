@@ -153,7 +153,7 @@ export default function Home() {
                       href="mailto:jay.bombales@gmail.com"
                       className="block text-2xl md:text-3xl font-medium hover:text-zinc-400 transition-colors underline decoration-zinc-800 underline-offset-8"
                     >
-                      jay.bombales@gmail.com
+                      jaybombales85@gmail.com
                     </a>
                   </div>
 

@@ -96,7 +96,7 @@ export default function AboutPage() {
                     Bicol University
                   </p>
                   <p className="text-zinc-500 text-sm">
-                    Bachelor's in Information Technology
+                    BS in Information Technology
                   </p>
                   <p className="font-mono text-[10px] text-zinc-600 bg-white/5 inline-block px-2 py-1">
                     4TH YEAR • 2022 — PRESENT
