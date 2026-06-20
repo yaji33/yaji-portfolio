@@ -1,16 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import ElecXusImage from "../../../public/images/elecxus.png";
-import ElecXusLogo from "../../../public/images/elecxus-logo.png";
-import PrivanceImage from "../../../public/images/privance.png";
-import PrivanceLogo from "../../../public/images/privance-logo.png";
-import AzendImage from "../../../public/images/azend.png";
-import AzendLogo from "../../../public/images/azend-logo.png";
-import EatEaseImage from "../../../public/images/eatease.png";
-import EatEaseLogo from "../../../public/images/eatease-logo.png";
-import Web3HubImage from "../../../public/images/web3-community-word-hub.png";
-import Web3HubLogo from "../../../public/images/word-hub-logo.png";
 
 export default function ProjectsPage() {
   return (
@@ -27,22 +17,23 @@ export default function ProjectsPage() {
         </div>
 
         <div className="space-y-32 md:space-y-48">
-          {/* PROJECT 01: ELECXUS */}
+
           <div className="group grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             <div className="relative">
-              <div className="relative w-full overflow-hidden bg-zinc-900 border border-white/[0.05]">
+              <div className="relative w-full aspect-video overflow-hidden bg-zinc-900 border border-white/[0.05]">
                 <Image
-                  src={ElecXusImage}
+                  src="/images/elecxus.png"
                   alt="ElecXus Dashboard"
-                  className="w-full h-auto object-center grayscale group-hover:grayscale-0 transition-all duration-700 ease-out"
-                  placeholder="blur"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover object-center transition-all duration-700 ease-out"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
               </div>
               <div className="absolute -bottom-6 -right-6 hidden lg:block z-10">
                 <div className="bg-white p-4 w-24 h-24 flex items-center justify-center shadow-2xl">
                   <Image
-                    src={ElecXusLogo}
+                    src="/images/elecxus-logo.png"
                     alt="ElecXus Logo"
                     width={60}
                     height={60}
@@ -82,6 +73,7 @@ export default function ProjectsPage() {
                 <a
                   href="https://elecxus.vercel.app/"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-4 group/link"
                 >
                   <span className="text-sm font-medium border-b border-white pb-1 group-hover/link:text-zinc-400 group-hover/link:border-zinc-400 transition-all">
@@ -95,7 +87,6 @@ export default function ProjectsPage() {
             </div>
           </div>
 
-          {/* PROJECT 02: PRIVANCE*/}
           <div className="group grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             <div className="space-y-8 lg:order-1 order-2">
               <h3 className="text-3xl md:text-5xl font-bold tracking-tighter uppercase">
@@ -122,6 +113,7 @@ export default function ProjectsPage() {
                 <a
                   href="https://privance.vercel.app/"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-4 group/link"
                 >
                   <span className="text-sm font-medium border-b border-white pb-1 group-hover/link:text-zinc-400 group-hover/link:border-zinc-400 transition-all">
@@ -135,19 +127,20 @@ export default function ProjectsPage() {
             </div>
 
             <div className="relative lg:order-2 order-1">
-              <div className="relative w-full overflow-hidden bg-zinc-900 border border-white/[0.05]">
+              <div className="relative w-full aspect-video overflow-hidden bg-zinc-900 border border-white/[0.05]">
                 <Image
-                  src={PrivanceImage}
+                  src="/images/privance.png"
                   alt="Privance App"
-                  className="w-full h-auto object-center grayscale group-hover:grayscale-0 transition-all duration-700 ease-out"
-                  placeholder="blur"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover object-center transition-all duration-700 ease-out"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
               </div>
               <div className="absolute -bottom-6 -left-6 hidden lg:block z-10">
                 <div className="bg-white p-4 w-24 h-24 flex items-center justify-center shadow-2xl">
                   <Image
-                    src={PrivanceLogo}
+                    src="/images/privance-logo.png"
                     alt="Privance Logo"
                     width={60}
                     height={60}
@@ -157,22 +150,22 @@ export default function ProjectsPage() {
             </div>
           </div>
 
-          {/* PROJECT 03: AZEND */}
           <div className="group grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             <div className="relative">
-              <div className="relative w-full overflow-hidden bg-zinc-900 border border-white/[0.05]">
+              <div className="relative w-full aspect-video overflow-hidden bg-zinc-900 border border-white/[0.05]">
                 <Image
-                  src={AzendImage}
+                  src="/images/azend.png"
                   alt="Azend Platform"
-                  className="w-full h-auto object-center grayscale group-hover:grayscale-0 transition-all duration-700 ease-out"
-                  placeholder="blur"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover object-center transition-all duration-700 ease-out"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
               </div>
               <div className="absolute -bottom-6 -right-6 hidden lg:block z-10">
                 <div className="bg-white p-4 w-24 h-24 flex items-center justify-center shadow-2xl">
                   <Image
-                    src={AzendLogo}
+                    src="/images/azend-logo.png"
                     alt="Azend Logo"
                     width={60}
                     height={60}
@@ -206,6 +199,7 @@ export default function ProjectsPage() {
                 <a
                   href="https://azend.vercel.app/"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-4 group/link"
                 >
                   <span className="text-sm font-medium border-b border-white pb-1 group-hover/link:text-zinc-400 group-hover/link:border-zinc-400 transition-all">
@@ -219,7 +213,6 @@ export default function ProjectsPage() {
             </div>
           </div>
 
-          {/* PROJECT 04: EATEASE */}
           <div className="group grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             <div className="space-y-8 lg:order-1 order-2">
               <h3 className="text-3xl md:text-5xl font-bold tracking-tighter uppercase">
@@ -246,6 +239,7 @@ export default function ProjectsPage() {
                 <a
                   href="https://eateaseweb-nine.vercel.app/"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-4 group/link"
                 >
                   <span className="text-sm font-medium border-b border-white pb-1 group-hover/link:text-zinc-400 group-hover/link:border-zinc-400 transition-all">
@@ -259,19 +253,20 @@ export default function ProjectsPage() {
             </div>
 
             <div className="relative lg:order-2 order-1">
-              <div className="relative w-full overflow-hidden bg-zinc-900 border border-white/[0.05]">
+              <div className="relative w-full aspect-video overflow-hidden bg-zinc-900 border border-white/[0.05]">
                 <Image
-                  src={EatEaseImage}
+                  src="/images/eatease.png"
                   alt="EatEase Platform"
-                  className="w-full h-auto object-center grayscale group-hover:grayscale-0 transition-all duration-700 ease-out"
-                  placeholder="blur"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover object-center transition-all duration-700 ease-out"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
               </div>
               <div className="absolute -bottom-6 -left-6 hidden lg:block z-10">
                 <div className="bg-white p-4 w-24 h-24 flex items-center justify-center shadow-2xl">
                   <Image
-                    src={EatEaseLogo}
+                    src="/images/eatease-logo.png"
                     alt="EatEase Logo"
                     width={60}
                     height={60}
@@ -281,22 +276,22 @@ export default function ProjectsPage() {
             </div>
           </div>
 
-          {/* PROJECT 05: WEB3 COMMUNITY HUB */}
           <div className="group grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             <div className="relative">
-              <div className="relative w-full overflow-hidden bg-zinc-900 border border-white/[0.05]">
+              <div className="relative w-full aspect-video overflow-hidden bg-zinc-900 border border-white/[0.05]">
                 <Image
-                  src={Web3HubImage}
+                  src="/images/web3-community-word-hub.png"
                   alt="Web3 Community Word Hub"
-                  className="w-full h-auto object-center grayscale group-hover:grayscale-0 transition-all duration-700 ease-out"
-                  placeholder="blur"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover object-center transition-all duration-700 ease-out"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
               </div>
               <div className="absolute -bottom-6 -right-6 hidden lg:block z-10">
                 <div className="bg-white p-4 w-24 h-24 flex items-center justify-center shadow-2xl">
                   <Image
-                    src={Web3HubLogo}
+                    src="/images/word-hub-logo.png"
                     alt="Web3 Hub Logo"
                     width={60}
                     height={60}
@@ -330,6 +325,7 @@ export default function ProjectsPage() {
                 <a
                   href="https://web3-community-hub.vercel.app/"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-4 group/link"
                 >
                   <span className="text-sm font-medium border-b border-white pb-1 group-hover/link:text-zinc-400 group-hover/link:border-zinc-400 transition-all">

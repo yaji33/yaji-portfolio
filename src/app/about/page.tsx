@@ -48,7 +48,7 @@ export default function AboutPage() {
                   src="/images/me.jpg"
                   alt="Jay Bombales"
                   fill
-                  className="object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                  className="object-cover transition-all duration-700"
                   sizes="(max-width: 768px) 100vw, 33vw"
                 />
               </div>
