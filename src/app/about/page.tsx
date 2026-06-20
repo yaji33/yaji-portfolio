@@ -99,7 +99,7 @@ export default function AboutPage() {
                     BS in Information Technology
                   </p>
                   <p className="font-mono text-[10px] text-zinc-600 bg-white/5 inline-block px-2 py-1">
-                    4TH YEAR • 2022 — PRESENT
+                    GRADUATE • 2022 — 2026
                   </p>
                 </div>
               </div>

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import AboutPage from "./about/page";
+import Experience from "@/components/Experience";
 import ProjectsPage from "./projects/page";
 
 export default function Home() {
@@ -73,6 +74,7 @@ export default function Home() {
 
         <div className="divide-y divide-white/[0.05]">
           <AboutPage />
+          <Experience />
           <ProjectsPage />
           <footer
             id="contact"
